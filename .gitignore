@@ -23,3 +23,20 @@ yarn-error.log
 /.nova
 /.vscode
 /.zed
+
+# 前端源码单独仓库管理，不进 PHP 仓库
+/resources/js
+/package.json
+/package-lock.json
+/pnpm-lock.yaml
+/yarn.lock
+/vite.config.ts
+/vite.config.js
+/tsconfig.json
+/jsconfig.json
+/components.json
+/eslint.config.js
+/.prettierrc
+/.prettierignore
+/tailwind.config.js
+/postcss.config.js
